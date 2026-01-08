@@ -1,0 +1,19 @@
+#img{
+    width: 400px;
+    height: 400px;
+    align-items: center;
+    border: 5px solid blue;
+    
+}
+p{
+    color: rgb(139, 17, 119);
+    font-size: larger;
+    border: 2px solid red;
+    padding: 10px;
+}
+div{
+    border: 20px solid rgb(223, 75, 198);
+    width: 400px;
+    background-color: aqua;
+    padding: 20px;
+}
